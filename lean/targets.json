@@ -9,5 +9,36 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-090934-242E-DDMOGFiveCyclesFiveAttachmentVerticesMinimumLength",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix $p=s=5$ in Question 1.10. Determine the least common length $L\\ge 3$ for which five disjoint directed $L$-cycles form an ornament with exactly five attachment vertices on some finite difference distance magic oriented base. Prove that the minimum is $L=4$. Show that every feasible attachment has $n\\ge 5$ and $L\\ge 4$, where $n$ is the base order. Show that length four works on every such base of order $n\\ge 5$ with its given labeling, including the edgeless base of order five.",
+          "title": "Minimum common cycle length for five directed cycles with five attachment vertices",
+          "value": "Five directed squares can balance the signed label sums at five distinct attachment vertices on any labeled base of order at least five. For five triangles, balance would force a partition of all fifteen labels into five triples in which the largest label equals the sum of the other two, which the consecutive labels rule out."
+        },
+        "zh": {
+          "statement": "在问题 1.10 中固定 $p=s=5$。求使五条互不相交的有向 $L$ 循环能在某个有限差分距离魔术有向底图上成为恰有五个连接点的装饰的最小共同长度 $L\\ge 3$。证明最小值是 $L=4$。证明每个可行的连接均满足 $n\\ge 5$ 和 $L\\ge 4$，其中 $n$ 是底图的阶。证明在任意阶为 $n\\ge 5$ 的此类底图上，保留给定标号时都能实现长度四，包括五阶无边底图。",
+          "title": "五条有向循环恰有五个连接点时的最小共同循环长度",
+          "value": "五个有向四边形可在任意给定标号的至少五阶底图上，使五个不同连接点处的正负标号和相等。若使用五个三角形，平衡条件将迫使十五个标号分成五个三元组，每组的最大值等于另外两个值之和，而连续标号的取值范围排除了这种划分。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Roza Aceska",
+          "McKailyn Lort",
+          "Allison Ripperger",
+          "Zach Wilcher"
+        ],
+        "locator": "arXiv:2611.10196v1, §1.2, Question 1.10 at p = s = 5 under Definitions 1.1–1.2 and 1.4–1.5.",
+        "path": "README.md",
+        "prior_credit": "Aceska, Lort, Ripperger and Wilcher pose the general minimum-length question in Question 1.10. Theorem 1.6 and Table 1 credit Aceska, Lort and Ripperger [2] with constructions for four cycles. Corollary 2.9 gives the minimum for four cycles with four attachment vertices. The fixed TrureTuring theorem fiveCycles_fiveNode_minimum supplies the five-cycle, five-attachment solution at length four, including attainment and the lower bound.",
+        "revision": "6d6af3696fb583fcfe8c85491dae472264fc6383",
+        "sha256": "8f9ef54d43a2363cb164fce13e7d9ae8e323492c4e664690a2080e2447b9f25e"
+      },
+      "state": "preparing",
+      "target_digest": "36bfcdd07691caea24316683d0d27cc65f17abf57351ba4f7a754118c6e3a842"
+    }
+  }
 }
