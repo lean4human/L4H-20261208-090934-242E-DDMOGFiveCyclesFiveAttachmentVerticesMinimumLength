@@ -24,6 +24,30 @@
           "value": "五个有向四边形可在任意给定标号的至少五阶底图上，使五个不同连接点处的正负标号和相等。若使用五个三角形，平衡条件将迫使十五个标号分成五个三元组，每组的最大值等于另外两个值之和，而连续标号的取值范围排除了这种划分。"
         }
       },
+      "review": {
+        "boundary_cases": "The first possible length is three. A feasible base has at least five vertices, and length four is attained already at order five.",
+        "correspondence": {
+          "conclusion": "Every feasible attachment has base order n≥5 and common length L≥4. Length four attaches to every eligible base, including a labeled edgeless base of order five.",
+          "correspondence": "Fin 5 × Fin L has precisely the required components. A sum type keeps the base and ornament disjoint. The cross arcs use the signed internal weights at shift zero, and attachmentNodes counts exactly the incident base vertices.",
+          "definitions": "Definitions 1.1 and 1.2 use incoming label sum minus outgoing label sum and an oriented DDM base. Definitions 1.4 and 1.5 give the shift-zero weighted sum and require exactly s base vertices adjacent to the ornament.",
+          "hypotheses": "Finite simple oriented base with its given consecutive DDM labeling. The ornament consists of five disjoint cyclically directed components of common length at least three, labeled bijectively by the next 5L integers.",
+          "reviewer": "site-review-EVfBguZGUUyD5mPsPud3niKR-KNLDEjbnB8zfP8aYEo",
+          "scope": "The exact p=s=5 specialization is posed through the general Question 1.10. Theorem 1.6 and Table 1 construct ornaments with four cycles, and Corollary 2.9 settles (p,s)=(4,4). Theorem 1.7 gives sufficiency of signed balance, whose necessity follows from the weight equation at each base vertex.",
+          "source_statement": "Aceska, Lort, Ripperger and Wilcher, arXiv:2611.10196v1, §1.2, Question 1.10 asks for the least common length L for positive p and s. This target fixes p=s=5."
+        },
+        "dependencies": "Lean 4.35.0 and Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679. The proof imports the fixed upstream declaration, and the target only imports Mathlib.",
+        "domains": "Natural L and n, finite vertex types and digraphs, and integer labels in the two consecutive positive intervals.",
+        "evidence": {
+          "audit_sha256": "64b8a488964efe57a62a625f8445259e80ca9b47d5d9ead852eea1ddd41fadb8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7c38b76c670be89f0786a0b93ad1973fc97c7dd18cf0305144d4ce7dd53eb833"
+        },
+        "nonvacuity": "An edgeless five-vertex base with consecutive labels admits the explicit five-square labeling.",
+        "preparer": "site-publication-6d6af3696fb583fcfe8c85491dae472264fc6383",
+        "reviewer": "site-review-EVfBguZGUUyD5mPsPud3niKR-KNLDEjbnB8zfP8aYEo",
+        "source_sha256": "8f9ef54d43a2363cb164fce13e7d9ae8e323492c4e664690a2080e2447b9f25e",
+        "target_digest": "36bfcdd07691caea24316683d0d27cc65f17abf57351ba4f7a754118c6e3a842"
+      },
       "source": {
         "authors": [
           "Roza Aceska",
@@ -37,7 +61,7 @@
         "revision": "6d6af3696fb583fcfe8c85491dae472264fc6383",
         "sha256": "8f9ef54d43a2363cb164fce13e7d9ae8e323492c4e664690a2080e2447b9f25e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "36bfcdd07691caea24316683d0d27cc65f17abf57351ba4f7a754118c6e3a842"
     }
   }
