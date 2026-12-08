@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The edgeless graph is DDM. The feasibility bound handles every base of order below five.",
+      "clause": "base",
+      "conclusion": "The same given g is used in the attachment and feasibility clauses.",
+      "definitions": "An asymmetric adjacency relation is an orientation of a finite simple graph. The weight definition is the incoming sum minus the outgoing sum, and the labeling bijects the vertices with the integer interval from 1 to n.",
+      "dependencies": "The frozen target depends on its three Mathlib imports. The verified solution imports the fixed TrureTuring declaration.",
+      "hypotheses": "The input base already has a DDM labeling. The paper establishes magic constant zero, which the natural-number constant in Lean admits.",
+      "nonvacuity": "The edgeless Fin 5 instance has labels i.val+1 and all weights zero.",
+      "quantifiers": "For every finite vertex type, digraph and specified base label function.",
+      "scope_and_credit": "Definitions 1.1–1.2 delimit the base. The source explicitly allows edgeless bases.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Length three is the smallest directed simple cycle in the question.",
+      "clause": "cycles",
+      "conclusion": "The common length and number of components agree with the specialization of Question 1.10.",
+      "definitions": "Arcs follow cyclic successor within each first-coordinate fiber. The ornament labels biject the interval n+1 through n+5L.",
+      "dependencies": "The frozen target depends on its three Mathlib imports. The verified solution imports the fixed TrureTuring declaration.",
+      "hypotheses": "Feasible assumes 3≤L before creating the required nonzero-length instance.",
+      "nonvacuity": "At L=4 the five fibers contain exactly twenty vertices.",
+      "quantifiers": "Fix five cycles and allow every natural L≥3 when testing feasibility.",
+      "scope_and_credit": "Question 1.10 and the following sentence set the directed-cycle convention and the length threshold.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero weight makes no cross arc because base labels are positive. Cyclic predecessors and successors are distinct at feasible lengths and the ornament labeling is injective.",
+      "clause": "join",
+      "conclusion": "The counted objects are distinct base vertices incident to cross arcs, exactly five.",
+      "definitions": "The sum retains each component’s internal adjacency. Weight +a sends an arc to base label a, and weight −a receives an arc from it. Sum.elim preserves both labelings.",
+      "dependencies": "The frozen target depends on its three Mathlib imports. The verified solution imports the fixed TrureTuring declaration.",
+      "hypotheses": "Every nonzero magnitude must occur as a base label. The joined adjacency is asymmetric and its combined labeling is DDM.",
+      "nonvacuity": "The verified length-four labeling uses exactly the five magnitudes 1 through 5.",
+      "quantifiers": "The ornament labeling is existential per base and length. The magnitude condition applies at each ornament vertex.",
+      "scope_and_credit": "Definitions 1.4–1.5 give the construction and incidence count. Theorem 1.7 is the signed sum sufficiency result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At L=3 five occupied magnitudes would divide fifteen labels into five balanced triples. The five singleton-side labels sum to at most 5n+65, forcing 15n+120≤2(5n+65), incompatible with n≥5.",
+      "clause": "minimum",
+      "conclusion": "The minimum over finite bases is four, with a named witness at n=5 and separate universally quantified bounds.",
+      "definitions": "Feasible is exactly existence of a length-at-least-three labeling satisfying IsAttachment. The conclusion also contains the given-labeling length-four construction.",
+      "dependencies": "The frozen target depends on its three Mathlib imports. The verified solution imports the fixed TrureTuring declaration.",
+      "hypotheses": "The upper bound needs only the DDM hypotheses and n≥5. The lower bound takes any feasible L.",
+      "nonvacuity": "The edgeless Fin 5 witness realizes L=4. The same twenty offsets work on every eligible base, with two labels on each sign for every magnitude.",
+      "quantifiers": "For every base and each feasible length, both lower bounds hold. Every eligible base has an attaining labeling.",
+      "scope_and_credit": "Question 1.10 supplies the question. The bound and attainment for p=s=5 are proved by the cited fixed TrureTuring declaration.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7c38b76c670be89f0786a0b93ad1973fc97c7dd18cf0305144d4ce7dd53eb833",
+  "repository": "lean4human/L4H-20261208-090934-242E-DDMOGFiveCyclesFiveAttachmentVerticesMinimumLength",
+  "reviewer_operation": "site-review-EVfBguZGUUyD5mPsPud3niKR-KNLDEjbnB8zfP8aYEo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The frozen manuscript, bilingual publication and Lean file agree on the p=s=5 instance of Question 1.10, with shift-zero attachment as in Definitions 1.4 and 1.5. Universal exclusion of L<4 and explicit attainment on the edgeless base give the exact least length over all bases. The given-labeling construction applies at every base order at least five. The cited paper presents related parameter cases and leaves this exact case open in v1.",
+  "source_digest": "8f9ef54d43a2363cb164fce13e7d9ae8e323492c4e664690a2080e2447b9f25e",
+  "target_id": "proposition"
+}
